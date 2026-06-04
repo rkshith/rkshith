@@ -1,16 +1,14 @@
-# Rakshith M L
+Rakshith M L
 
-building AI-native software.
+learning full-stack development and AI by building projects.
 
-interested in large language models, reinforcement learning, autonomous agents, and backend systems.
+currently exploring:
 
-currently building:
+llms
+ai agents
+backend systems
+full-stack applications
 
-* ai agents
-* llm-powered applications
-* ai-native software systems
-* full-stack ai products
-
-focused on shipping real systems.
+trying to understand how real software systems work end-to-end.
 
 twitter → https://twitter.com/rakshith_twt
